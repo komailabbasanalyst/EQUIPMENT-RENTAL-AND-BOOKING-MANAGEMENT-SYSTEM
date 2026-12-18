@@ -1,2 +1,2 @@
-# C-Programming
-C programming practice, laboratory exercises, assignments, and projects.
+# EQUIPMENT RENTAL AND BOOKING MANAGEMENT SYSTEM
+Equipment Rental System developed as part of Programming Fundamentals coursework.
