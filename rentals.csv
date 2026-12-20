@@ -1,3 +1,4 @@
+BookingNo,EquipmentID,Quantity,Return(1:Yes/2:No)
 1001,101,2,1
 1001,102,3,1
 1001,103,1,0

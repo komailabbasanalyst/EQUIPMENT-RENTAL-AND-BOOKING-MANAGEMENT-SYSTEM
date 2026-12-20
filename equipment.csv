@@ -1,4 +1,4 @@
-Equipment ID,Equipment Name,Daily Rates,Total Quantity
+EquipmentID,EquipmentName,DailyRates,TotalQuantity
 101,Drill Machine,500,10
 102,Electric Generator,1500,5
 103,Air Compressor,1000,8
